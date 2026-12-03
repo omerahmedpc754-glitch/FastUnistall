@@ -31,3 +31,8 @@ Prefer the terminal? Open one in the project folder and run: chmod +x setup.sh &
 - Tested on Zorin OS. Other Ubuntu-based systems should work too, but are not tested.
 
 Made by the same person as OS Fast Downloads, which installs files with one right-click.
+
+Notes
+• This is untested. It reads the package list with dpkg and apt, so if the list comes up empty or an app is missing, tell me what you see and I will adjust it.
+• Just the app uses apt remove, so settings are kept. Deep clean uses apt purge, then autoremove, then deletes the app's folders in your home directory. It looks for folders named after the package, so some apps with differently named folders may leave a few small files behind.
+• If setup.sh says permission denied, run chmod +x setup.sh first.
